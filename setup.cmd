@@ -1,0 +1,1 @@
+pip install pyperclip pillow pynput psutil pywin32
